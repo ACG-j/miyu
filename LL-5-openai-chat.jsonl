@@ -1,0 +1,2 @@
+{"preset": "ll-a", "tools": 8, "tools_bytes": 8248, "request_bytes": 10618, "plugin_entries": [], "skill_search": false, "lazy_tool_count": 0, "lazy_skill_count": 0, "declared_skill_count": 6, "skill_block_bytes": 2213, "auto_candidates": 0}
+{"preset": "ll-b", "tools": 4, "tools_bytes": 1649, "request_bytes": 1836, "plugin_entries": ["plugin_describe", "plugin_invoke"], "skill_search": true, "lazy_tool_count": 7, "lazy_skill_count": 6, "declared_skill_count": 0, "skill_block_bytes": 36, "auto_candidates": 7}
