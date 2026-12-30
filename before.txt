@@ -1,0 +1,6 @@
+openai-chat | skills 2 | auto False | first 24813 | total 75660 bytes | requests 3 | read + mcp__stats__summarize | OK
+openai-chat | skills 40 | auto False | first 30345 | total 92256 bytes | requests 3 | read + mcp__stats__summarize | OK
+openai-responses | skills 2 | auto False | first 24924 | total 75861 bytes | requests 3 | read + mcp__stats__summarize | OK
+openai-responses | skills 40 | auto False | first 30456 | total 92457 bytes | requests 3 | read + mcp__stats__summarize | OK
+anthropic | skills 2 | auto False | first 23727 | total 72530 bytes | requests 3 | read + mcp__stats__summarize | OK
+anthropic | skills 40 | auto False | first 29259 | total 89126 bytes | requests 3 | read + mcp__stats__summarize | OK

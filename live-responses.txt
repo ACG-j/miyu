@@ -1,0 +1,2 @@
+openai-responses auto verification code: True mean and percentiles: True MCP arguments: True
+model.called: 3 tool calls: ['skill_search', 'plugin_describe', 'read', 'plugin_invoke']
