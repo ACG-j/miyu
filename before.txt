@@ -1,0 +1,1 @@
+openai-chat native=False tools=2 lookup=plugin_describe first_bytes=10821 prefix=OK results=[0.89435, 0.751748]

@@ -1,0 +1,6 @@
+openai-chat native=False tools=2 lookup=plugin_search first_bytes=676 prefix=OK results=[0.89435, 0.751748]
+openai-chat native=True tools=2 lookup=plugin_search first_bytes=676 prefix=OK results=[0.89435, 0.751748]
+openai-responses native=False tools=2 lookup=plugin_search first_bytes=709 prefix=OK results=[0.89435, 0.751748]
+openai-responses native=True tools=1 lookup=plugin_search first_bytes=385 prefix=OK results=[0.89435, 0.751748]
+anthropic native=False tools=2 lookup=plugin_search first_bytes=695 prefix=OK results=[0.89435, 0.751748]
+anthropic native=True tools=101 lookup=plugin_search first_bytes=45553 prefix=OK results=[0.89435, 0.751748]
