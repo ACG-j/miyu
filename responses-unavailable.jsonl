@@ -1,0 +1,2 @@
+{"error": "CLI failure 1 ['403', '503', 'unavailable']", "mode": "auto", "length": "short", "stage": "pair"}
+{"rounds": [], "model": "gpt-6.3-astra", "mode": "auto", "length": "short", "repeat": 0, "stage": "pair", "passed": false, "tools": [], "queries": [], "received": [], "statuses": [], "requests": [{"result": "error", "usage": null, "usd": null}]}

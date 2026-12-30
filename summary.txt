@@ -1,0 +1,84 @@
+chat.jsonl short
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 6/6 12 0 0 0 0 0 0 2301 83712 0 935 86948 0.001157286 0.000192881
+preset 6/6 12 0 0 0 0 0 0 2302 8576 0 931 11809 0.000929628 0.000154938
+manual 6/6 15 1 0 1 2 0 0 3786 21888 0 1268 26942 0.001394364 0.000232394
+auto 6/6 17 2 2 2 4 0 0 4439 27392 0 2161 33992 0.002044626 0.000340771
+chat.jsonl long
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 6/6 12 0 0 0 0 0 0 2482 439808 0 1166 443456 0.002391324 0.000398554
+preset 6/6 12 0 0 0 0 0 0 2407 365952 0 1146 369505 0.002146506 0.000357751
+manual 6/6 16 1 0 1 3 0 0 19277 485632 0 1976 506885 0.005534046 0.000922341
+auto 6/6 15 1 1 1 3 0 0 25871 445184 0 1925 472980 0.006371202 0.001061867
+chat.jsonl all
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 12/12 24 0 0 0 0 0 0 4783 523520 0 2101 530404 0.003548610 0.000295717
+preset 12/12 24 0 0 0 0 0 0 4709 374528 0 2077 381314 0.003076134 0.000256344
+manual 12/12 31 2 0 2 5 0 0 23063 507520 0 3244 533827 0.006928410 0.000577367
+auto 12/12 32 3 3 3 7 0 0 30310 472576 0 4086 506972 0.008415828 0.000701319
+chat.jsonl setup
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 3/3 3 0 0 0 0 0 0 690 108672 0 88 109450 0.000482316 0.000160772
+preset 3/3 3 0 0 0 0 0 0 696 89856 0 424 90976 0.000628368 0.000209456
+manual 3/3 3 0 0 0 0 0 0 30101 62464 0 161 92726 0.004799142 0.001599714
+auto 3/3 3 0 0 0 0 0 0 30258 61824 0 71 92153 0.004766772 0.001588924
+chat.jsonl incl_setup
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 12/12 27 0 0 0 0 0 0 5473 632192 0 2189 639854 0.004030926 0.000335910
+preset 12/12 27 0 0 0 0 0 0 5405 464384 0 2501 472290 0.003704502 0.000308708
+manual 12/12 34 2 0 2 5 0 0 53164 569984 0 3405 626553 0.011727552 0.000977296
+auto 12/12 35 3 3 3 7 0 0 60568 534400 0 4157 599125 0.013182600 0.001098550
+one full tasks 6 passed 6 requests 12 estimated USD 0.001653456
+one preset tasks 6 passed 6 requests 12 estimated USD 0.00140745
+one manual tasks 6 passed 6 requests 12 estimated USD 0.00147051
+one auto tasks 6 passed 6 requests 12 estimated USD 0.00157545
+pair full tasks 6 passed 6 requests 12 estimated USD 0.001895154
+pair preset tasks 6 passed 6 requests 12 estimated USD 0.001668684
+pair manual tasks 6 passed 6 requests 19 estimated USD 0.0054579
+pair auto tasks 6 passed 6 requests 20 estimated USD 0.006840378
+repository.jsonl short
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 8/8 19 0 0 0 0 0 0 7038 75136 0 1780 83954 0.002349108 0.000293638
+preset 8/8 19 0 0 0 1 0 0 6244 43264 0 1940 51448 0.002230392 0.000278799
+manual 8/8 29 3 2 3 10 0 0 13077 114304 0 4812 132193 0.005191662 0.000648958
+auto 8/8 19 0 0 0 1 0 0 8755 50688 0 2226 61669 0.002800914 0.000350114
+repository.jsonl long
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 7/8 20 0 0 0 0 0 0 7593 642048 0 1395 651036 0.003902094 0.000557442
+preset 8/8 18 0 0 0 0 0 0 5955 548096 0 1540 555591 0.003461538 0.000432692
+manual 8/8 20 1 1 1 2 0 0 6571 628608 0 2460 637639 0.004347474 0.000543434
+auto 8/8 18 0 0 0 0 0 0 34349 528512 0 2095 564956 0.007994886 0.000999361
+repository.jsonl all
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 15/16 39 0 0 0 0 0 0 14631 717184 0 3175 734990 0.006251202 0.000416747
+preset 16/16 37 0 0 0 1 0 0 12199 591360 0 3480 607039 0.005691930 0.000355746
+manual 16/16 49 4 3 4 12 0 0 19648 742912 0 7272 769832 0.009539136 0.000596196
+auto 16/16 37 0 0 0 1 0 0 43104 579200 0 4321 626625 0.010795800 0.000674737
+repository.jsonl setup
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 2/2 2 0 0 0 0 0 0 288 61696 0 47 62031 0.000256488 0.000128244
+preset 2/2 2 0 0 0 0 0 0 440 58368 0 43 58851 0.000266904 0.000133452
+manual 2/2 2 0 0 0 0 0 0 28427 31487 0 54 59968 0.004390911 0.002195455
+auto 2/2 2 0 0 0 0 0 0 28428 30976 0 53 59457 0.004388928 0.002194464
+repository.jsonl incl_setup
+mode passed/tasks requests queries batch_query query_rounds tool_errors failed_requests missing_usage uncached cache_read cache_write output total_tokens estimated_USD USD_per_completed
+full 15/16 41 0 0 0 0 0 0 14919 778880 0 3222 797021 0.006507690 0.000433846
+preset 16/16 39 0 0 0 1 0 0 12639 649728 0 3523 665890 0.005958834 0.000372427
+manual 16/16 51 4 3 4 12 0 0 48075 774399 0 7326 829800 0.013930047 0.000870628
+auto 16/16 39 0 0 0 1 0 0 71532 610176 0 4374 686082 0.015184728 0.000949045
+guides full tasks 4 passed 3 requests 9 estimated USD 0.001945236
+guides preset tasks 4 passed 4 requests 8 estimated USD 0.001710408
+guides manual tasks 4 passed 4 requests 10 estimated USD 0.002621286
+guides auto tasks 4 passed 4 requests 9 estimated USD 0.002047902
+heads full tasks 4 passed 4 requests 12 estimated USD 0.001638072
+heads preset tasks 4 passed 4 requests 11 estimated USD 0.001420014
+heads manual tasks 4 passed 4 requests 12 estimated USD 0.00177951
+heads auto tasks 4 passed 4 requests 9 estimated USD 0.001395324
+presets full tasks 4 passed 4 requests 9 estimated USD 0.00115926
+presets preset tasks 4 passed 4 requests 8 estimated USD 0.000877728
+presets manual tasks 4 passed 4 requests 16 estimated USD 0.002859738
+presets auto tasks 4 passed 4 requests 9 estimated USD 0.001056012
+toolchain full tasks 4 passed 4 requests 9 estimated USD 0.001508634
+toolchain preset tasks 4 passed 4 requests 10 estimated USD 0.00168378
+toolchain manual tasks 4 passed 4 requests 11 estimated USD 0.002278602
+toolchain auto tasks 4 passed 4 requests 10 estimated USD 0.006296562

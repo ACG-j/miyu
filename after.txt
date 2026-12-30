@@ -1,0 +1,12 @@
+openai-chat | 40 MCP tools | 3 model requests | CLI Markdown titles
+### Tool: Look up tool parameters `mcp__stats__summarize, mcp__stats__frequency`
+### Tool: Summarize observations
+MCP calls: 1 | summarize {'percentiles': [50, 75], 'values': [1, 2, 6]}
+openai-responses | 40 MCP tools | 3 model requests | CLI Markdown titles
+### Tool: Look up tool parameters `mcp__stats__summarize, mcp__stats__frequency`
+### Tool: Summarize observations
+MCP calls: 1 | summarize {'percentiles': [50, 75], 'values': [1, 2, 6]}
+anthropic | 40 MCP tools | 3 model requests | CLI Markdown titles
+### Tool: Look up tool parameters `mcp__stats__summarize, mcp__stats__frequency`
+### Tool: Summarize observations
+MCP calls: 1 | summarize {'percentiles': [50, 75], 'values': [1, 2, 6]}

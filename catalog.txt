@@ -1,0 +1,9 @@
+openai-chat | skills 2 | auto True | first 4400 | total 14484 bytes | requests 3 | read + plugin_invoke | OK
+openai-chat | skills 40 | auto True | first 4363 | total 19963 bytes | requests 4 | skill_search + read + plugin_invoke | OK
+openai-chat | dormant after discovery and after use | third session calls mcp__stats__summarize directly | OK
+openai-responses | skills 2 | auto True | first 4435 | total 14457 bytes | requests 3 | read + plugin_invoke | OK
+openai-responses | skills 40 | auto True | first 4400 | total 19847 bytes | requests 4 | skill_search + read + plugin_invoke | OK
+openai-responses | dormant after discovery and after use | third session calls mcp__stats__summarize directly | OK
+anthropic | skills 2 | auto True | first 4416 | total 14648 bytes | requests 3 | read + plugin_invoke | OK
+anthropic | skills 40 | auto True | first 4350 | total 20118 bytes | requests 4 | skill_search + read + plugin_invoke | OK
+anthropic | dormant after discovery and after use | third session calls mcp__stats__summarize directly | OK
